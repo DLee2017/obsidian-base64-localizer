@@ -1,0 +1,9 @@
+{
+  "id": "base64-image-localizer",
+  "name": "Base64 Image Localizer",
+  "version": "1.0.0",
+  "minAppVersion": "1.1.0",
+  "description": "将 Obsidian 笔记中的 Base64 图片批量或单文件导出为本地附件，并替换引用，解决 Base64 导致搜索缓慢的问题。",
+  "author": "WorkBuddy",
+  "isDesktopOnly": false
+}

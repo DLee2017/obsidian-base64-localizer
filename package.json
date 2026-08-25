@@ -1,0 +1,21 @@
+{
+  "name": "base64-image-localizer",
+  "version": "1.0.0",
+  "description": "将 Obsidian 笔记中的 Base64 图片导出为本地附件并替换引用。",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs",
+    "typecheck": "tsc -noEmit -skipLibCheck"
+  },
+  "keywords": ["obsidian", "plugin", "base64", "image"],
+  "author": "WorkBuddy",
+  "license": "MIT",
+  "devDependencies": {
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "^1.4.11",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.5"
+  }
+}
